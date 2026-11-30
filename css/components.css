@@ -1,0 +1,232 @@
+/* ==========================================================================
+   components.css — Botões, botão flutuante do WhatsApp, voltar ao topo,
+   lista de verificação, estrelas e redes sociais
+   ========================================================================== */
+
+/* ---------- Botões (pílula) ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 190px;
+  height: 47px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  color: var(--color-white);
+  text-align: center;
+  white-space: nowrap;
+  transition: background-color var(--transition);
+}
+
+.btn--pink {
+  background-color: var(--color-pink);
+}
+
+.btn--pink:hover,
+.btn--pink:focus-visible {
+  background-color: var(--color-pink-hover);
+}
+
+.btn--lilac {
+  background-color: var(--color-lilac);
+}
+
+.btn--lilac:hover,
+.btn--lilac:focus-visible {
+  background-color: var(--color-lilac-hover);
+}
+
+/* ---------- Botão flutuante do WhatsApp ---------- */
+.whatsapp-float {
+  position: fixed;
+  right: 47px;
+  bottom: 44px;
+  z-index: 90;
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+}
+
+.whatsapp-float img {
+  width: 100%;
+  height: 100%;
+}
+
+/* ---------- Voltar ao topo (somente celular, como no original) ---------- */
+.back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 41px;
+  z-index: 90;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--color-white);
+  color: #000;
+  border: 1px solid rgba(0, 0, 0, 0.6);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* ---------- Rótulo acima dos títulos ---------- */
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 19px;
+  color: var(--color-pink);
+}
+
+/* ---------- Lista com ícones de verificação ---------- */
+.checklist {
+  display: grid;
+  grid-template-columns: 392px 1fr;
+  row-gap: 12px;
+}
+
+.checklist__item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 33px;
+  font-size: 16px;
+  line-height: 22.4px;
+  white-space: nowrap;
+}
+
+.checklist__item img {
+  flex: 0 0 33px;
+  width: 33px;
+  height: 33px;
+}
+
+/* ---------- Estrelas ---------- */
+.stars {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+}
+
+.stars img {
+  width: 20px;
+  height: 20px;
+}
+
+/* ---------- Redes sociais ---------- */
+.social {
+  display: flex;
+  gap: 16px;
+}
+
+.social a {
+  display: block;
+  width: 25px;
+  height: 25px;
+  transition: opacity 0.2s ease;
+}
+
+.social a:hover {
+  opacity: 0.7;
+}
+
+/* ---------- Carrossel de depoimentos ---------- */
+.carousel {
+  position: absolute;
+  inset: 0;
+  background: var(--color-card);
+}
+
+.carousel__viewport {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.carousel__track {
+  display: flex;
+  height: 100%;
+  transition: transform 0.6s cubic-bezier(0.83, 0, 0.17, 1);
+  will-change: transform;
+}
+
+.carousel__slide {
+  flex: 0 0 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  margin: 0;
+  padding: 40px 88px 72px 373px;
+}
+
+.carousel__arrow {
+  position: absolute;
+  top: 159px;
+  z-index: 2;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  transition: opacity 0.2s ease;
+}
+
+.carousel__arrow:hover {
+  opacity: 0.6;
+}
+
+.carousel__arrow img {
+  width: 100%;
+  height: 100%;
+}
+
+/* No original a seta "anterior" ficava escondida atrás da foto;
+   aqui ela fica logo à direita da foto para continuar utilizável. */
+.carousel__arrow--prev {
+  left: 322px;
+}
+
+.carousel__arrow--next {
+  left: 911px;
+}
+
+.carousel__arrow--next img {
+  transform: scaleX(-1);
+}
+
+.carousel__dots {
+  position: absolute;
+  top: 312px;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  gap: 13px;
+}
+
+.carousel__dot {
+  width: 12px;
+  height: 12px;
+  padding: 3px;
+  background: var(--color-blue);
+  background-clip: content-box;
+  transition: background-color 0.3s ease;
+}
+
+.carousel__dot.is-active {
+  background-color: rgba(244, 114, 182, 0.36);
+}

@@ -1,0 +1,74 @@
+/* ==========================================================================
+   variables.css — Identidade visual (cores, fontes, medidas)
+   Altere aqui para mudar a aparência do site inteiro.
+   Valores extraídos do site Wix original.
+   ========================================================================== */
+
+/* ---------- Fontes ----------
+   Montserrat: arquivo local (assets/fonts), licença OFL.
+   Lilita One: fonte dos títulos. Carregada do Google Fonts (ver README para
+   hospedar localmente). Licença OFL. */
+@font-face {
+  font-family: "Montserrat";
+  src: url("../assets/fonts/montserrat-latin-variable.woff") format("woff");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lilita One";
+  src: local("Lilita One"), local("LilitaOne-Regular"),
+       url("https://fonts.gstatic.com/s/lilitaone/v15/i7dPIFZ9Zz-WBtRtedDbYEF8RQ.woff2") format("woff2");
+  /* faixa de pesos: a Lilita (peso único) é usada sem "negrito falso",
+     e se ela não carregar a fonte reserva aparece em negrito */
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  /* Paleta principal */
+  --color-lilac: #a799c3;          /* títulos, logo, borda do cabeçalho */
+  --color-pink: #f472b6;           /* botões, links do menu */
+  --color-blue: #3db1ff;           /* pontos do carrossel, balões */
+  --color-text: #000000;
+  --color-text-soft: #807595;      /* subtítulo do topo */
+  --color-white: #ffffff;
+  --color-card: #fffdfd;           /* cartão dos depoimentos */
+  --color-star: #d5a733;
+  --color-whatsapp: #25d366;
+
+  /* Fundos das seções */
+  --bg-hero: linear-gradient(90deg, #dbe9fe 0%, #ffd3ee 100%);
+  --bg-sobre: #f0e9ff;
+  --bg-metodologia: linear-gradient(360deg, rgba(223, 184, 255, 0.7) 1.93%, rgba(206, 219, 255, 0.7) 100%);
+  --bg-avaliacoes: linear-gradient(90deg, rgba(244, 114, 182, 0.28) 0%, rgba(61, 177, 255, 0.48) 100%);
+  --bg-contato: linear-gradient(90deg, rgba(61, 177, 255, 0.2) 0%, rgba(244, 114, 182, 0.15) 100%);
+  --bg-footer: linear-gradient(90deg, rgba(61, 177, 255, 0.34) 0%, rgba(244, 114, 182, 0.28) 100%);
+
+  /* Hover dos botões (mesmo comportamento do Wix: 70% de opacidade) */
+  --color-pink-hover: rgba(244, 114, 182, 0.7);
+  --color-lilac-hover: rgba(167, 153, 195, 0.7);
+
+  /* Tipografia */
+  --font-display: "Lilita One", "Arial Rounded MT Bold", "Trebuchet MS", sans-serif;
+  --font-body: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  /* Substitutos para fontes licenciadas do Wix (Futura, Lulo Clean, Avenir) */
+  --font-quote: "Futura", "Futura PT", "Century Gothic", "Montserrat", sans-serif;
+  --font-wide: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+
+  /* Medidas */
+  --site-width: 980px;
+  --header-height: 95px;     /* 10px borda + 85px */
+  --header-border: 10px;
+  --radius-pill: 300px;
+  --transition: 0.4s ease-in-out;
+}
+
+@media (max-width: 999px) {
+  :root {
+    --header-height: 80px;
+  }
+}

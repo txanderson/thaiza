@@ -1,0 +1,352 @@
+/* ==========================================================================
+   pages/home.css — Seções da página inicial (layout desktop ≥ 1000px)
+   As medidas (px) reproduzem as posições do site Wix original,
+   em um container de 980px centralizado.
+   Os ajustes para tablet e celular estão em responsive.css.
+   ========================================================================== */
+
+/* =========================== INÍCIO (HERO) =========================== */
+.hero {
+  height: 608px;
+  background: var(--bg-hero);
+}
+
+.hero__inner {
+  z-index: 1;
+  height: 100%;
+}
+
+.hero__content {
+  padding-top: 109px;
+}
+
+.hero__title {
+  width: 561px;
+  font-size: 50px;
+  letter-spacing: 0.01em;
+}
+
+.hero__text {
+  width: 598px;
+  margin-top: 36px;
+  font-size: 16px;
+  line-height: 27.2px;
+  color: var(--color-text-soft);
+}
+
+.hero__actions {
+  display: flex;
+  gap: 48px;
+  margin-top: 65px;
+}
+
+.hero__illustration {
+  position: absolute;
+  top: 92px;
+  left: 623px;
+  width: 357px;
+  height: 357px;
+}
+
+/* Decorações posicionadas a partir do centro da tela */
+.hero__cloud-1     { top: 7px;   left: calc(50% - 684px); width: 113px; height: 85px; }
+.hero__cloud-2     { top: 516px; left: calc(50% - 325px); width: 76px;  height: 57px; }
+.hero__balloon-yellow { top: 282px; left: calc(50% - 590px); width: 55px; height: 69px; }
+.hero__balloon-red { top: 138px; left: calc(50% + 608px); width: 45px;  height: 57px; }
+.hero__balloon-teal { top: 423px; left: calc(50% + 537px); width: 50px; height: 63px; }
+
+/* =========================== SOBRE MIM =========================== */
+.sobre {
+  height: 664px;
+  background: var(--bg-sobre);
+}
+
+.sobre__inner {
+  height: 100%;
+}
+
+.sobre__media {
+  position: absolute;
+  inset: 0;
+}
+
+.sobre__photo {
+  position: absolute;
+  top: 91px;
+  left: -90px;
+  z-index: 1;
+  width: 445px;
+  height: 571px;
+}
+
+.sobre__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sobre__hex--1 { top: 237px; left: -125px; width: 154px; height: 134px; }
+.sobre__hex--2 { top: 371px; left: -120px; width: 132px; height: 114px; }
+.sobre__hex--3 { top: 106px; left: 95px;   width: 154px; height: 134px; }
+.sobre__hex--4 { top: 239px; left: 140px;  width: 154px; height: 134px; }
+.sobre__hex--5 { top: 371px; left: 223px;  width: 132px; height: 114px; }
+.sobre__hex--6 { top: 485px; left: 223px;  width: 132px; height: 114px; }
+
+/* Faixa rosa: existe apenas no layout de celular do original */
+.sobre__bar {
+  display: none;
+}
+
+.sobre__content {
+  position: relative;
+  z-index: 2;
+  width: 617px;
+  margin-left: 380px;
+  padding-top: 31px;
+}
+
+.sobre__title {
+  margin-top: 15px;
+}
+
+.sobre__text {
+  margin-top: 38px;
+  font-size: 16px;
+  line-height: 22.4px;
+  text-align: justify;
+}
+
+.sobre__text p + p {
+  margin-top: 23px;
+}
+
+.checklist {
+  margin-top: 114px;
+}
+
+.sobre__btn {
+  margin-top: 48px;
+}
+
+/* =========================== METODOLOGIA =========================== */
+.metodologia {
+  height: 603px;
+  background: var(--bg-metodologia);
+}
+
+.metodologia__inner {
+  height: 100%;
+  padding-top: 52px;
+}
+
+.metodologia__grid {
+  position: absolute;
+  top: 111px;
+  left: -90px;
+  display: grid;
+  /* coluna esquerda | imagem | coluna direita (espaços de 77px e 41px como no original) */
+  grid-template-columns: 380px 77px 245px 41px 347px;
+  align-items: start;
+}
+
+.metodologia__col--left  { grid-column: 1; }
+.metodologia__photo      { grid-column: 3; }
+.metodologia__col--right { grid-column: 5; }
+
+.metodologia__col {
+  display: flex;
+  flex-direction: column;
+  padding-top: 13px;
+}
+
+.metodologia__col--left  { gap: 35px; }
+.metodologia__col--right { gap: 43px; }
+
+.metodologia__photo {
+  width: 245px;
+  height: 363px;
+  overflow: hidden;
+  /* forma de arco do original (máscara do Wix) */
+  border-radius: 50% 50% 0 0 / 37.2% 37.2% 0 0;
+}
+
+.metodologia__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.method {
+  display: grid;
+  grid-template-columns: 68px 1fr;
+  column-gap: 22px;
+  align-items: center;
+}
+
+.metodologia__col--right .method {
+  column-gap: 17px;
+}
+
+.method__icon {
+  width: 68px;
+  height: 68px;
+}
+
+.method__title {
+  font-size: 30px;
+  letter-spacing: 0.01em;
+}
+
+.method__title--narrow {
+  max-width: 240px;
+}
+
+.method__text {
+  margin-top: 23px;
+  font-size: 16px;
+  line-height: 22.4px;
+}
+
+.metodologia__col--left .method:first-child .method__text { max-width: 270px; }
+.metodologia__col--left .method--wide .method__text { max-width: 290px; margin-top: 16px; }
+.metodologia__col--right .method:first-child .method__text { max-width: 290px; }
+.metodologia__col--right .method:last-child .method__text { max-width: 280px; margin-top: 24px; }
+
+/* =========================== AVALIAÇÕES =========================== */
+.avaliacoes {
+  height: 643px;
+  background: var(--bg-avaliacoes);
+}
+
+.avaliacoes__inner {
+  height: 100%;
+  padding-top: 58px;
+}
+
+.avaliacoes .stars {
+  margin-top: 26px;
+}
+
+.testimonials {
+  position: absolute;
+  top: 166px;
+  left: 0;
+  width: 980px;
+  height: 360px;
+}
+
+.testimonials__photo {
+  position: absolute;
+  top: -48px;
+  left: -19px;
+  z-index: 3;
+  width: 327px;
+  height: 437px;
+  border-radius: 30px;
+  overflow: hidden;
+  background: var(--color-white);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.testimonials__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.testimonial__quote {
+  font-family: var(--font-quote);
+  font-size: 19px;
+  font-weight: 300;
+  line-height: 30.4px;
+  letter-spacing: 0.05em;
+}
+
+.testimonial__author {
+  margin-top: 16px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 28.8px;
+  letter-spacing: 0.05em;
+}
+
+/* =========================== CONTATO =========================== */
+.contato {
+  height: 687px;
+  background: var(--bg-contato);
+}
+
+.contato__inner {
+  height: 100%;
+}
+
+.contact-card {
+  position: absolute;
+  top: 104px;
+  left: 5px;
+  z-index: 2;
+  width: 416px;
+  height: 503px;
+  padding: 81px 50px 0;
+  background: var(--color-white);
+  border-radius: 50px;
+}
+
+.contact-card__line {
+  display: block;
+  width: 40px;
+  border-top: 2px solid #000;
+}
+
+.contact-card__title {
+  margin-top: 28px;
+  font-family: var(--font-wide);
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 35px;
+  letter-spacing: 0.25em;
+}
+
+.contact-card__info {
+  margin-top: 20px;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 27.2px;
+}
+
+.contact-card__info p + p {
+  margin-top: 28px;
+}
+
+.contact-card__city,
+.contact-card__label {
+  font-weight: 300;
+  letter-spacing: 0.02em;
+}
+
+.contact-card__info a:hover {
+  color: var(--color-pink);
+}
+
+.contact-card .social {
+  margin-top: 46px;
+}
+
+.contato__art {
+  position: absolute;
+  inset: 0;
+}
+
+.contato__photo {
+  position: absolute;
+  top: 183px;
+  left: 445px;
+  z-index: 1;
+  width: 514px;
+  height: 288px;
+}
+
+.contato__cloud        { top: 379px; left: 449px; z-index: 2; width: 505px; height: 198px; }
+.contato__balloon-blue { top: 104px; left: 911px; width: 73px; height: 92px; }
+.contato__balloon-pink { top: 154px; left: 489px; width: 65px; height: 81px; }
+.contato__balloon-lilac { top: 326px; left: 912px; width: 47px; height: 59px; }
